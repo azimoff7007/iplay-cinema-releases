@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "mirrors": {},
+  "disabled": [],
+  "home_rows": {
+    "asilmedia": "https://asilmedia.org/lastnews/",
+    "kinochilar": "https://kinochilar.com/lastnews/",
+    "uzmovi": "https://uzmovi.net/lastnews",
+    "uzbeklar": "https://uzbeklar.biz/lastnews/",
+    "kinovibe": "https://kinovibe.cc/lastnews/"
+  }
+}
